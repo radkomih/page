@@ -498,7 +498,7 @@ main {
   margin-top: 0.4rem;
   margin-bottom: 0.65rem;
   color: var(--lime);
-  font-size: clamp(0.75rem, 0.9vw, 0.86rem);
+  font-size: clamp(0.8125rem, 1vw, 0.9375rem);
 }
 
 .resume-section:not(#about) .subheading {
@@ -597,15 +597,36 @@ main {
   display: none;
 }
 
-.project-link {
+.project-group {
+  margin-top: 1.15rem;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--line-strong);
+}
+
+.project-group h4 {
+  margin-bottom: 0.35rem;
+  color: var(--gold-heading);
+  font-size: 0.78rem;
+  font-weight: 820;
+  letter-spacing: 0.08em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.project-link,
+.project-title {
   color: var(--surface);
   font-weight: 840;
+}
+
+.project-link {
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
-.resume-section:not(#about) .project-link {
-  color: #222;
+.resume-section:not(#about) .project-link,
+.resume-section:not(#about) .project-title {
+  color: #555;
 }
 
 .resume-section:not(#about) .project-link:hover,
@@ -872,6 +893,7 @@ main {
 
   html {
     scroll-behavior: auto;
+    background: #fcfaf7;
   }
 
   .skip-link {
@@ -879,7 +901,8 @@ main {
   }
 
   .sidebar {
-    position: static;
+    position: fixed;
+    height: 100%;
   }
 
   main {
@@ -898,6 +921,7 @@ main {
 
   h2,
   h3,
+  .project-group h4,
   .resume-content>strong {
     break-after: avoid-page;
   }
@@ -919,6 +943,7 @@ main {
 
   .hero-metrics,
   .social-links,
+  .project-group,
   .resume-list li,
   .resume-date,
   .resume-content>p {
@@ -930,18 +955,7 @@ main {
   }
 
   #professional-experience .resume-item {
-    display: block;
     break-inside: auto;
-  }
-
-  #professional-experience .resume-content>h3 {
-    padding-right: 16rem;
-  }
-
-  #professional-experience .resume-date {
-    position: absolute;
-    top: 0;
-    right: 0;
   }
 
   .social-links a {

@@ -7,7 +7,7 @@
   <meta name="description" content="Radosvet Mihtarski, Senior Software Engineer resume" />
   <meta name="keywords" content="Radosvet Mihtarski, senior software engineer, backend engineer, blockchain, AI" />
   <link rel="icon" href="src/assets/images/favicon.png" />
-  <link rel="stylesheet" href="src/styles.css?v=3" />
+  <link rel="stylesheet" href="src/styles.css?v=7" />
   <title>Radosvet Mihtarski CV</title>
 </head>
 
@@ -44,7 +44,7 @@
             <dl class="hero-metrics" aria-label="Professional highlights">
               <div>
                 <dt>Focus</dt>
-                <dd>AI Agents, Distributed Systems, Cloud-Native Infrastructure</dd>
+                <dd>Distributed Systems, Cloud-Native Infrastructure, AI</dd>
               </div>
             </dl>
 
@@ -112,73 +112,109 @@
               grant proposals, and helped secure multiple grants.
             </p>
 
-            <ul class="resume-list" aria-label="Project list">
-              <li>
-                <a class="project-link" href="https://hederion.com" target="_blank" rel="noopener noreferrer">Hedera:
-                  AI Explorer</a>
-                - Led development of Hederion, an AI explorer combining live and historical Hedera data through
-                MCP tools backed by vector search, REST/GraphQL APIs, and BigQuery. Chose a lower-cost LLM and
-                designed the agent harness and tools to address its limitations. Built an evaluation framework to
-                track how system changes affected answer quality.
-              </li>
-              <li>
-                <a class="project-link" href="https://www.hedera.com/" target="_blank" rel="noopener noreferrer">Hedera:
-                  DevOps CLI</a>
-                - Worked within the Hedera ecosystem, a public network whose nodes maintain a shared transaction
-                ledger. Focused primarily on a DevOps CLI for provisioning bare-metal Kubernetes clusters for consensus
-                nodes, block nodes,
-                and supporting services.
-              </li>
-              <li>
-                <a class="project-link" href="https://limechain.github.io/gosemble" target="_blank"
-                  rel="noopener noreferrer">Polkadot: Framework &amp; Toolchain</a>
-                - Researched and secured multiple grants for an alternative Polkadot-compatible blockchain runtime
-                in Go; as a result, co-developed the Gosemble framework, including core runtime modules and SCALE codec
-                support.
-                A major focus was building a custom Go compiler toolchain for Polkadot’s standalone WebAssembly
-                requirements, including implementing a WASM compilation target and a custom garbage
-                collector integrated with the required external allocator.
-              </li>
-              <li>
-                <a class="project-link" href="https://limechain.tech" target="_blank"
-                  rel="noopener noreferrer">LimeChain:
-                  MPC Cryptography System</a>
-                - Contributed to a multi-party computation (MPC) system that securely signs transactions without
-                any one party holding the complete private key, enabling automated operations across multiple
-                blockchains and protocols.
-              </li>
-              <li>
-                <a class="project-link" href="https://www.coinbase.com/" target="_blank"
-                  rel="noopener noreferrer">Coinbase: Tokenized Equities</a>
-                - Contributed to a microservices architecture that uses smart contracts to represent brokerage-held
-                shares as blockchain tokens, enabling on-chain transfers and corporate actions such as dividends and
-                stock splits. Responsible for financial state consistency between off-chain and on-chain systems,
-                partial failure handling and reconciliation.
-              </li>
-              <li>
-                <a class="project-link" href="https://taiko.xyz/" target="_blank" rel="noopener noreferrer">Ethereum:
-                  Taiko Preconfirmations</a>
-                - Worked on transaction preconfirmations for Taiko, an Ethereum L2, to provide fast transaction
-                inclusion guarantees. Modified mempool handling, and transaction ordering, block building,
-                execution and sequencing to support these guarantees across the transaction processing pipeline.
-              </li>
-              <li>
-                <a class="project-link" href="https://test-grail.bitcoinos.build/" target="_blank"
-                  rel="noopener noreferrer">Bitcoin OS: L2 Bridge</a>
-                - Contributed to R&amp;D for Grail, a trust-minimized bridge between Bitcoin and other blockchain
-                networks,
-                using Bitcoin as its settlement layer and providing sequenced
-                transaction data for zero-knowledge proof generation.
-              </li>
-              <li>
-                <a class="project-link" href="https://www.neuraprotocol.io/" target="_blank"
-                  rel="noopener noreferrer">Neura: AI-Native Blockchain</a>
-                - Designed and implemented components of a custom EVM-compatible blockchain built for an AI-native
-                economy, where AI agents and users can interact and transact. The system adapted Sui's DAG-based
-                Narwhal-Bullshark consensus mechanism and integrated it with Reth as the execution layer, achieving
-                fast block execution within a few seconds.
-              </li>
-            </ul>
+            <div class="project-group">
+              <h4 id="limechain-compilers">Compilers</h4>
+              <ul class="resume-list" aria-labelledby="limechain-compilers">
+                <li>
+                  <a class="project-link" href="https://limechain.github.io/gosemble" target="_blank"
+                    rel="noopener noreferrer">Polkadot: Framework &amp; Toolchain</a>
+                  - Researched and secured multiple grants for an alternative Polkadot-compatible blockchain runtime
+                  in Go; as a result, co-developed the Gosemble framework, including core runtime modules and SCALE
+                  codec
+                  support.
+                  A major focus was building a custom Go compiler toolchain for Polkadot’s standalone WebAssembly
+                  requirements, including implementing a WASM compilation target and a custom garbage
+                  collector integrated with the required external allocator.
+                </li>
+              </ul>
+            </div>
+
+            <div class="project-group">
+              <h4 id="limechain-ai">AI</h4>
+              <ul class="resume-list" aria-labelledby="limechain-ai">
+                <li>
+                  <a class="project-link" href="" target="_blank" rel="noopener noreferrer">Hedera:
+                    AI Explorer</a>
+                  - Led development of Hederion, an AI explorer combining live and historical Hedera data through
+                  MCP tools backed by vector search, REST/GraphQL APIs, and BigQuery. Chose a lower-cost LLM and
+                  designed the agent harness and tools to address its limitations. Built an evaluation framework to
+                  track how system changes affected answer quality.
+                </li>
+              </ul>
+            </div>
+
+            <div class="project-group">
+              <h4 id="limechain-fintech">FinTech</h4>
+              <ul class="resume-list" aria-labelledby="limechain-fintech">
+                <li>
+                  <a class="project-link" href="https://www.coinbase.com/" target="_blank"
+                    rel="noopener noreferrer">Coinbase: Tokenized Equities</a>
+                  - Contributed to a microservices architecture that uses smart contracts to represent brokerage-held
+                  shares as blockchain tokens, enabling on-chain transfers and corporate actions such as dividends and
+                  stock splits. Responsible for financial state consistency between off-chain and on-chain systems,
+                  partial failure handling and reconciliation.
+                </li>
+              </ul>
+            </div>
+
+            <div class="project-group">
+              <h4 id="limechain-blockchain">Blockchain</h4>
+              <ul class="resume-list" aria-labelledby="limechain-blockchain">
+                <li>
+                  <a class="project-link" href="https://taiko.xyz/" target="_blank" rel="noopener noreferrer">Ethereum:
+                    Taiko Preconfirmations</a>
+                  - Worked on transaction preconfirmations for Taiko, an Ethereum L2, to provide fast transaction
+                  inclusion guarantees. Modified mempool handling, and transaction ordering, block building,
+                  execution and sequencing to support these guarantees across the transaction processing pipeline.
+                </li>
+                <li>
+                  <a class="project-link" href="https://www.neuraprotocol.io/" target="_blank"
+                    rel="noopener noreferrer">Neura: AI-Native Blockchain</a>
+                  - Designed and implemented components of a custom EVM-compatible blockchain built for an AI-native
+                  economy, where AI agents and users can interact and transact. The system adapted Sui's DAG-based
+                  Narwhal-Bullshark consensus mechanism and integrated it with Reth as the execution layer, achieving
+                  fast block execution within a few seconds.
+                </li>
+              </ul>
+            </div>
+
+            <div class="project-group">
+              <h4 id="limechain-cryptography">Cryptography</h4>
+              <ul class="resume-list" aria-labelledby="limechain-cryptography">
+                <li>
+                  <a class="project-link" href="https://limechain.tech" target="_blank"
+                    rel="noopener noreferrer">LimeChain:
+                    MPC Cryptography System</a>
+                  - Contributed to a multi-party computation (MPC) system that securely signs transactions without
+                  any one party holding the complete private key, enabling automated operations across multiple
+                  blockchains and protocols.
+                </li>
+                <li>
+                  <a class="project-link" href="https://test-grail.bitcoinos.build/" target="_blank"
+                    rel="noopener noreferrer">Bitcoin OS: L2 Bridge</a>
+                  - Contributed to R&amp;D for Grail, a trust-minimized bridge between Bitcoin and other blockchain
+                  networks,
+                  using Bitcoin as its settlement layer and providing sequenced
+                  transaction data for zero-knowledge proof generation.
+                </li>
+              </ul>
+            </div>
+
+            <div class="project-group">
+              <h4 id="limechain-infrastructure">Cloud Infrastructure</h4>
+              <ul class="resume-list" aria-labelledby="limechain-infrastructure">
+                <li>
+                  <a class="project-link" href="https://www.hedera.com/" target="_blank"
+                    rel="noopener noreferrer">Hedera:
+                    DevOps CLI</a>
+                  - Worked within the Hedera ecosystem, a public network whose nodes maintain a shared transaction
+                  ledger. Focused primarily on a DevOps CLI for provisioning bare-metal Kubernetes clusters for
+                  consensus
+                  nodes, block nodes,
+                  and supporting services.
+                </li>
+              </ul>
+            </div>
 
             <ul class="resume-list" aria-label="Technology stack">
               <li>
@@ -201,14 +237,17 @@
               scalability.
             </p>
 
-            <ul class="resume-list" aria-label="Project list">
-              <li>
-                <a class="project-link" href="https://www.b2bmg.com/" target="_blank" rel="noopener noreferrer">B2B
-                  Media Group: Marketing Intelligence Platform</a>
-                - Unified data from multiple sources to help B2B marketers identify prospective customers, run
-                targeted campaigns, and generate qualified leads.
-              </li>
-            </ul>
+            <div class="project-group">
+              <h4 id="b2b-marketing-intelligence">Advertising</h4>
+              <ul class="resume-list" aria-labelledby="b2b-marketing-intelligence">
+                <li>
+                  <a class="project-link" href="https://www.b2bmg.com/" target="_blank" rel="noopener noreferrer">B2B
+                    Media Group: Marketing Intelligence Platform</a>
+                  - Unified data from multiple sources to help B2B marketers identify prospective customers, run
+                  targeted campaigns, and generate qualified leads.
+                </li>
+              </ul>
+            </div>
 
             <ul class="resume-list" aria-label="Technology stack">
               <li>Ruby on Rails, JavaScript, MySQL, ClickHouse, Kafka, Redis, Docker, Kubernetes, AWS</li>
@@ -227,10 +266,15 @@
               legacy services and investigated production performance issues.
             </p>
 
-            <ul class="resume-list" aria-label="Project list">
-              <li>Advertising platform - Built account-based analytics, campaign workflows, and data processing
-                features.</li>
-            </ul>
+            <div class="project-group">
+              <h4 id="nexgen-advertising">Advertising</h4>
+              <ul class="resume-list" aria-labelledby="nexgen-advertising">
+                <li>
+                  <span class="project-title">Advertising platform</span>
+                  - Built account-based analytics, campaign workflows, and data processing features.
+                </li>
+              </ul>
+            </div>
 
             <ul class="resume-list" aria-label="Technology stack">
               <li>Ruby on Rails, MySQL, Elasticsearch, Redis, Docker, AWS</li>
@@ -249,16 +293,36 @@
               integrations, and frontend development.
             </p>
 
-            <ul class="resume-list" aria-label="Project list">
-              <li>
-                <a class="project-link" href="https://boulevardbulgaria.bg/" target="_blank"
-                  rel="noopener noreferrer">Boulevard Bulgaria: News Media Platform</a>
-                - Built content management, analytics, and advertising features.
-              </li>
-              <li>Football platform - Built features for news, statistics, predictions, betting, and advertising.
-              </li>
-              <li>Custom integrations - Built e-commerce automation and third-party integrations.</li>
-            </ul>
+            <div class="project-group">
+              <h4 id="elevate-publishing">Digital Publishing</h4>
+              <ul class="resume-list" aria-labelledby="elevate-publishing">
+                <li>
+                  <a class="project-link" href="https://boulevardbulgaria.bg/" target="_blank"
+                    rel="noopener noreferrer">Boulevard Bulgaria: News Media Platform</a>
+                  - Built content management, analytics, and advertising features.
+                </li>
+              </ul>
+            </div>
+
+            <div class="project-group">
+              <h4 id="elevate-sports">Sports</h4>
+              <ul class="resume-list" aria-labelledby="elevate-sports">
+                <li>
+                  <span class="project-title">Football platform</span>
+                  - Built features for news, statistics, predictions, betting, and advertising.
+                </li>
+              </ul>
+            </div>
+
+            <div class="project-group">
+              <h4 id="elevate-ecommerce">E-commerce</h4>
+              <ul class="resume-list" aria-labelledby="elevate-ecommerce">
+                <li>
+                  <span class="project-title">Custom integrations</span>
+                  - Built e-commerce automation and third-party integrations.
+                </li>
+              </ul>
+            </div>
 
             <ul class="resume-list" aria-label="Technology stack">
               <li>Ruby on Rails, JavaScript, MySQL, Elasticsearch, Redis, Docker, AWS</li>
@@ -280,25 +344,40 @@
               incident investigation, deployments, and day-to-day operations.
             </p>
 
-            <ul class="resume-list" aria-label="Project list">
-              <li>
-                <a class="project-link" href="https://www.metrilo.com/ecommerce-analytics" target="_blank"
-                  rel="noopener noreferrer">Metrilo: E-commerce Analytics</a>
-                - Worked on the core event-processing pipeline for customer and store
-                activity, which powered analytics, CRM, reporting, and segmentation.
-              </li>
-              <li>
-                <a class="project-link" href="https://www.metrilo.com/email-marketing" target="_blank"
-                  rel="noopener noreferrer">Metrilo: Email Automations</a>
-                - Built email automation, tracking, reporting, and templating features.
-              </li>
-              <li>
-                <a class="project-link" href="https://apps.shopify.com/metrilo" target="_blank"
-                  rel="noopener noreferrer">Metrilo: Shopify Integration</a>
-                - Built and maintained the Shopify app and integration service that
-                collected and processed online store data.
-              </li>
-            </ul>
+            <div class="project-group">
+              <h4 id="metrilo-analytics">Analytics</h4>
+              <ul class="resume-list" aria-labelledby="metrilo-analytics">
+                <li>
+                  <a class="project-link" href="https://www.metrilo.com/ecommerce-analytics" target="_blank"
+                    rel="noopener noreferrer">Metrilo: E-commerce Analytics</a>
+                  - Worked on the core event-processing pipeline for customer and store
+                  activity, which powered analytics, CRM, reporting, and segmentation.
+                </li>
+              </ul>
+            </div>
+
+            <div class="project-group">
+              <h4 id="metrilo-email-marketing">Email Marketing</h4>
+              <ul class="resume-list" aria-labelledby="metrilo-email-marketing">
+                <li>
+                  <a class="project-link" href="https://www.metrilo.com/email-marketing" target="_blank"
+                    rel="noopener noreferrer">Metrilo: Email Automations</a>
+                  - Built email automation, tracking, reporting, and templating features.
+                </li>
+              </ul>
+            </div>
+
+            <div class="project-group">
+              <h4 id="metrilo-integrations">Ecommerce</h4>
+              <ul class="resume-list" aria-labelledby="metrilo-integrations">
+                <li>
+                  <a class="project-link" href="https://apps.shopify.com/metrilo" target="_blank"
+                    rel="noopener noreferrer">Metrilo: Shopify Integration</a>
+                  - Built and maintained the Shopify app and integration service that
+                  collected and processed online store data.
+                </li>
+              </ul>
+            </div>
 
             <ul class="resume-list" aria-label="Technology stack">
               <li>Ruby on Rails, Ember.js, MongoDB, Redis, Docker, Kubernetes, GCP</li>
@@ -330,9 +409,8 @@
         <article class="resume-item compact">
           <div class="resume-content">
             <h3>Domains of Experience</h3>
-            <p>Blockchain Protocols, AI Agent Systems,
-              Applied Cryptography (MPC, Zero-Knowledge), Fintech,
-              Data Processing and Analytics, E-commerce</p>
+            <p>Blockchain, AI, Cryptography (MPC, Zero-Knowledge),
+              Fintech, Analytics, E-commerce</p>
           </div>
         </article>
         <article class="resume-item compact">

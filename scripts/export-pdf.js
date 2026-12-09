@@ -15,6 +15,11 @@ const { extname, join, resolve } = require('path');
 const root = resolve(__dirname, '..');
 const publicDir = join(root, 'public');
 const outputPath = join(publicDir, 'cv.pdf');
+// Keep desktop breakpoints and viewport-based typography when printing to A4.
+const viewportWidth = 1440;
+const paperWidth = 210 / 25.4;
+const paperHeight = 297 / 25.4;
+const printScale = paperWidth * 96 / viewportWidth;
 const chromeCandidates = [
   process.env.CHROME_BIN,
   '/usr/bin/google-chrome',
@@ -217,6 +222,12 @@ async function main() {
     await cdp.open;
 
     await cdp.send('Page.enable');
+    await cdp.send('Emulation.setDeviceMetricsOverride', {
+      width: viewportWidth,
+      height: Math.round(paperHeight * 96 / printScale),
+      deviceScaleFactor: 1,
+      mobile: false,
+    });
     await cdp.send('Emulation.setEmulatedMedia', { media: 'print' });
 
     const loaded = cdp.once('Page.loadEventFired');
@@ -224,20 +235,24 @@ async function main() {
     await loaded;
 
     await cdp.send('Runtime.evaluate', {
-      expression: 'document.fonts ? document.fonts.ready : Promise.resolve()',
+      expression: `Promise.all([
+        document.fonts.ready,
+        ...Array.from(document.images, image => image.decode().catch(() => {})),
+      ])`,
       awaitPromise: true,
     });
 
     const pdf = await cdp.send('Page.printToPDF', {
       printBackground: true,
-      paperWidth: 8.27,
-      paperHeight: 11.69,
+      paperWidth,
+      paperHeight,
       marginTop: 0,
       marginRight: 0,
       marginBottom: 0,
       marginLeft: 0,
-      scale: 1,
-      preferCSSPageSize: true,
+      scale: printScale,
+      preferCSSPageSize: false,
+      displayHeaderFooter: false,
     });
 
     writeFileSync(outputPath, Buffer.from(pdf.data, 'base64'));
